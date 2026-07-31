@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dinossauros - Gigantes Pré-Históricos</title>
+
+<style>
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background-color: #d9d9d9;
+}
+
+header {
+background-color: #819c99;
+color: #beb8b8;
+text-align: center;
+max-width: 800px;
+margin: 20px auto 0;
+border: solid 1px #819c99;
+padding: 16px;
+}
+
+main {
+background-color: #24302b;
+color: white;
+max-width: 800px;
+margin: 0 auto 20px;
+padding: 20px;
+border-radius: 8px;
+}
+
+img {
+max-width: 100%;
+height: auto; /* <-- Correção importante */
+border-radius: 8px;
+margin: 10px 0;
+}
+
+.conteudo {
+line-height: 1.8;
+}
+
+.artigo-autor {
+font-weight: bold;
+margin-top: 20px;
+color: #a8c4c0;
+}
+
+button {
+font-size: 24px;
+padding: 8px 16px;
+background-color: #819c99;
+color: white;
+border: none;
+border-radius: 50px;
+cursor: pointer;
+margin-top: 15px;
+}
+
+button:hover {
+background-color: #5f7a77;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Dinossauros - Gigantes Pré-Históricos</h1>
+<img src="Gemini_Generated_Image_snexnfsnexnfsnex.png"
+alt="Imagem de dinossauros">
+</header>
+
+<main>
+<div class="conteudo">
+<p><strong>Por um Fã de Dinossauros</strong></p>
+
+<p>
+Os dinossauros foram alguns dos seres mais impressionantes que já existiram no planeta.
+Eles viveram na Terra durante cerca de 165 milhões de anos, em um período muito anterior
+ao surgimento dos seres humanos. Nesse longo intervalo de tempo, desenvolveram uma grande
+diversidade de espécies, com diferentes tamanhos, formas e hábitos de vida.
+</p>
+
+<h2>Dinossauros: Répteis que dominaram a Terra</h2>
+
+<p>
+Os dinossauros viveram há milhões de anos, variando de pequenos a gigantes.
+Foram extintos provavelmente pela queda de um asteroide e as aves são consideradas
+descendentes de alguns grupos de dinossauros.
+</p>
+
+<p class="artigo-autor">Por: Pedro</p>
+<button>👍🏻<span>0</span></button>
+<button>👎🏻</button>
+</div>
+</main>
+
+</body>
+<script>
+const botoes = document.querySelectorAll("button");//variável para acessar o botão.
+
+botoes.forEach(fution(botao){
+botao.addEventListener("click", botaoClicado);//quando acontecer um clique, será executada uma função chamada botaoClicado.
+
+function botaoClicado() { //cria uma função chamada botaoClicado.
+console.log("fui clicado");// exibe uma mensagem no console.
+let texto = botao.querySelector("span");////seleciona o elemento "span" que esta dentro do botão e o guarda na variavel texto.
+texto.textContent++;// soma 1 ao valor atual. Assim, o contador aumenta a cada clique.
+
+}
+})
+</script>
+</html>
